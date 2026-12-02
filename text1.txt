@@ -1,1 +1,2 @@
 Test amaçlı yapılan git dosyasıdır.
+Test edildiği sürece sorun yok.
